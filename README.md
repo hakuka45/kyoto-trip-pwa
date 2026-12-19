@@ -1,7 +1,25 @@
 # 京都五日 · 家庭伴游 PWA（最小示例）
 
+线上地址（GitHub Pages，HTTPS，可直接装到手机主屏）：
+**https://hakuka45.github.io/kyoto-trip-pwa/**
+
 从 Google AI Studio 演示里那个「家庭日本伴游」提示词做的本地最小版本：
 纯静态、零依赖、可离线、可添加到手机主屏幕。
+
+## 手机试装
+
+- Android（Chrome / Edge）：打开上面的地址 → 右上角菜单 → 「安装应用」或「添加到主屏幕」。
+- iPhone（Safari）：打开地址 → 分享按钮 → 「添加到主屏幕」。
+- 如果手机打不开 `github.io`，多半是网络问题，换网络或开代理再试。
+
+## 更新线上版本
+
+```bash
+cd projects/japan-trip-pwa
+git add -A && git commit -m "update" && git push
+```
+
+推送后 GitHub Pages 约 1 分钟自动重新发布；改了外壳文件记得把 `sw.js` 里的 `VERSION` 加一。
 
 ## 三个页面
 
