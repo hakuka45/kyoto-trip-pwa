@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>京都五日 · 家庭伴游</title>
+  <meta name="description" content="家庭日本伴游小应用：行程、每日导览卡、拍菜单识菜与汇率换算。">
+  <meta name="theme-color" content="#1c2b4a">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="京都伴游">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-head">
+    <div>
+      <p class="eyebrow">阿部家の京都旅行</p>
+      <h1>京都五日 · 全家伴游</h1>
+    </div>
+    <span class="date-chip">12/22 – 12/26</span>
+  </header>
+
+  <main id="view" class="view"></main>
+
+  <nav class="tabbar" aria-label="主导航">
+    <button type="button" data-tab="trip" class="active" aria-current="page">
+      <span class="ico">🗺️</span><span>行程</span>
+    </button>
+    <button type="button" data-tab="cards">
+      <span class="ico">🪪</span><span>导览卡</span>
+    </button>
+    <button type="button" data-tab="menu">
+      <span class="ico">📷</span><span>拍菜单</span>
+    </button>
+  </nav>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
